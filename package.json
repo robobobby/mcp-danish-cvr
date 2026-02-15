@@ -1,0 +1,21 @@
+{
+  "name": "mcp-danish-cvr",
+  "version": "0.1.0",
+  "description": "MCP server for Danish CVR (company registry) lookups via cvrapi.dk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-danish-cvr": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["mcp", "danish", "cvr", "company", "registry", "nordic"],
+  "author": "robobobby",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.0.0"
+  }
+}
